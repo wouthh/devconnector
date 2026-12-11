@@ -16,7 +16,7 @@ app.use(bodyParser.json());
 // DB Config
 const db = require('./config/keys').mongoURI;
 
-// Connect to MongoDB (keep Mongoose 6 strict query filtering explicit)
+// Connect to MongoDB (keep strict query filtering explicit)
 mongoose.set('strictQuery', true);
 mongoose
   .connect(db)
